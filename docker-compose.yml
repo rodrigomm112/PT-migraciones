@@ -1,0 +1,164 @@
+version: '3.8'
+
+# ============================================
+# Doctoralia Migration Pipeline
+# ============================================
+# Run with: docker-compose up
+#
+# This will:
+# 1. Start PostgreSQL database
+# 2. Wait for DB to be healthy
+# 3. Run migrations automatically
+# 4. Load pre-scraped data from JSON files
+#
+# NOTE: Data is already scraped and saved in /data folder
+# NO scraping occurs during docker-compose up
+# ============================================
+
+services:
+  # PostgreSQL Database
+  db:
+    image: postgres:16-alpine
+    container_name: doctoralia_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      POSTGRES_DB: ${POSTGRES_DB:-doctoralia_migration}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./docker/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-postgres} -d ${POSTGRES_DB:-doctoralia_migration}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+    networks:
+      - doctoralia_network
+
+  # Migration Pipeline Application
+  app:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: doctoralia_app
+    restart: "no"
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      # Database
+      DATABASE_URL: postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:-postgres}@db:5432/${POSTGRES_DB:-doctoralia_migration}?schema=clinic
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      POSTGRES_DB: ${POSTGRES_DB:-doctoralia_migration}
+
+      # Scraping Configuration
+      SCRAPE_DELAY_MS: ${SCRAPE_DELAY_MS:-3000}
+      MAX_RETRIES: ${MAX_RETRIES:-5}
+      RETRY_DELAY_MS: ${RETRY_DELAY_MS:-10000}
+      TIMEOUT_MS: ${TIMEOUT_MS:-60000}
+      MAX_CONCURRENT_PAGES: ${MAX_CONCURRENT_PAGES:-3}
+
+      # Data Generation
+      NUM_PATIENTS: ${NUM_PATIENTS:-100}
+      NUM_APPOINTMENTS: ${NUM_APPOINTMENTS:-500}
+
+      # Cities to scrape
+      CITIES: ${CITIES:-Lima,Arequipa,Cusco}
+
+      # Logging
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+
+      # Anti-Detection (Stealth Mode)
+      STEALTH_MODE: ${STEALTH_MODE:-true}
+      HEADLESS: ${HEADLESS:-true}
+
+      # Rate Limiting
+      ENABLE_RATE_LIMITING: ${ENABLE_RATE_LIMITING:-true}
+      MAX_REQUESTS_PER_MINUTE: ${MAX_REQUESTS_PER_MINUTE:-30}
+
+      # Session Management
+      ENABLE_SESSION_PERSISTENCE: ${ENABLE_SESSION_PERSISTENCE:-true}
+      SESSION_MAX_AGE_HOURS: ${SESSION_MAX_AGE_HOURS:-24}
+      SESSION_MAX_REQUESTS: ${SESSION_MAX_REQUESTS:-100}
+
+      # API Detection
+      ENABLE_API_DETECTION: ${ENABLE_API_DETECTION:-true}
+
+      # Proxy (optional)
+      ROTATE_PROXIES: ${ROTATE_PROXIES:-false}
+      # PROXY_HOST: ${PROXY_HOST:-}
+      # PROXY_PORT: ${PROXY_PORT:-}
+      # PROXY_USERNAME: ${PROXY_USERNAME:-}
+      # PROXY_PASSWORD: ${PROXY_PASSWORD:-}
+
+      # Production mode
+      NODE_ENV: production
+
+    volumes:
+      # Persist scraped data and debug info
+      - ./data:/app/data
+    networks:
+      - doctoralia_network
+    # Security: Run with reduced privileges
+    security_opt:
+      - no-new-privileges:true
+    # Allow more shared memory for Chromium
+    shm_size: '2gb'
+
+  # Prisma Studio - Database GUI
+  prisma-studio:
+    image: node:20-slim
+    container_name: doctoralia_prisma_studio
+    restart: unless-stopped
+    working_dir: /app
+    command: >
+      sh -c "apt-get update && apt-get install -y openssl &&
+             npm install prisma@5.22.0 @prisma/client@5.22.0 &&
+             npx prisma generate &&
+             npx prisma studio --port 5555 --browser none"
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:-postgres}@db:5432/${POSTGRES_DB:-doctoralia_migration}?schema=clinic
+    ports:
+      - "5555:5555"
+    volumes:
+      - ./prisma:/app/prisma:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - doctoralia_network
+
+  # pgAdmin Web Interface
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: doctoralia_pgadmin
+    restart: unless-stopped
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@admin.com
+      PGADMIN_DEFAULT_PASSWORD: admin
+      PGADMIN_CONFIG_SERVER_MODE: "False"
+      PGADMIN_CONFIG_MASTER_PASSWORD_REQUIRED: "False"
+    ports:
+      - "5050:80"
+    volumes:
+      - ./docker/pgadmin/servers.json:/pgadmin4/servers.json:ro
+      - pgadmin_data:/var/lib/pgadmin
+    depends_on:
+      - db
+    networks:
+      - doctoralia_network
+
+volumes:
+  postgres_data:
+    driver: local
+  pgadmin_data:
+    driver: local
+
+networks:
+  doctoralia_network:
+    driver: bridge

@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "f1e69005-98eb-4a08-9",
+    "doctorIndex": 19,
+    "patientIndex": 42,
+    "treatmentIndex": 0,
+    "startDateTime": "2025-11-12T14:00:00.000Z",
+    "endDateTime": "2025-11-12T14:45:00.000Z",
+    "status": "cancelled",
+    "reason": "Electrocardiograma"
+  },
+  {
+    "id": "5ac538e1-8f57-4e5c-8",
+    "doctorIndex": 136,
+    "patientIndex": 64,
+    "treatmentIndex": 0,
+    "startDateTime": "2025-12-22T14:30:00.000Z",
+    "endDateTime": "2025-12-22T15:00:00.000Z",
+    "status": "completed",
+    "reason": "Plan nutricional"
+  },
+  {
+    "id": "a73a37d7-8713-4d54-b",
+    "doctorIndex": 340,
+    "patientIndex": 99,
+    "treatmentIndex": 0,
+    "startDateTime": "2024-08-23T14:00:00.000Z",
+    "endDateTime": "2024-08-23T14:45:00.000Z",
+    "status": "cancelled",
+    "reason": "Papanicolaou"
+  },
+  {
+    "id": "e3557941-7fb8-48a6-9",
+    "doctorIndex": 330,
+    "patientIndex": 13,
+    "treatmentIndex": 0,
+    "startDateTime": "2024-10-10T12:30:00.000Z",
+    "endDateTime": "2024-10-10T13:15:00.000Z",
+    "status": "cancelled",
+    "reason": "Endoscopia"
+  },
+  {
+    "id": "861cad04-453c-4edd-9",
+    "doctorIndex": 175,
+    "patientIndex": 16,
+    "treatmentIndex": 2,
+    "startDateTime": "2025-09-25T09:00:00.000Z",
+    "endDateTime": "2025-09-25T09:45:00.000Z",
+    "status": "no_show",
+    "reason": "Glaucoma"
+  },
+  {
+    "id": "ea8431e6-71b5-4173-a",
+    "doctorIndex": 11,
+    "patientIndex": 3,
+    "treatmentIndex": 0,
+    "startDateTime": "2024-09-17T13:30:00.000Z",
+    "endDateTime": "2024-09-17T14:30:00.000Z",
+    "status": "completed",
+    "reason": "Electrocardiograma"
+  },
+  {
+    "id": "cb1417b5-3f3a-453c-8",
+    "doctorIndex": 251,
+    "patientIndex": 70,
+    "treatmentIndex": 1,
+    "startDateTime": "2024-09-26T17:00:00.000Z",
+    "endDateTime": "2024-09-26T18:00:00.000Z",
+    "status": "completed",
+    "reason": "Ecocardiograma"
+  },
+  {
+    "id": "757ea1ca-5bb0-4f23-b",
+    "doctorIndex": 45,
+    "patientIndex": 3,
+    "treatmentIndex": 2,
+    "startDateTime": "2025-09-10T15:30:00.000Z",
+    "endDateTime": "2025-09-10T16:00:00.000Z",
+    "status": "scheduled",
+    "reason": "Psoriasis"
+  },
+  {
+    "id": "229c3e82-c299-437b-b",
+    "doctorIndex": 344,
+    "patientIndex": 50,
+    "treatmentIndex": 1,
+    "startDateTime": "2024-10-03T13:30:00.000Z",
+    "endDateTime": "2024-10-03T14:30:00.000Z",
+    "status": "no_show",
+    "reason": "Control prenatal"
+  },
+  {
+    "id": "a4039465-1d4e-49b4-9",
+    "doctorIndex": 130,
+    "patientIndex": 78,
+    "treatmentIndex": 0,
+    "startDateTime": "2024-05-24T11:00:00.000Z",
+    "endDateTime": "2024-05-24T11:30:00.000Z",
+    "status": "no_show",
+    "reason": "Plan nutricional"
+  },
+  {
+    "id": "27b77542-7fa6-430f-8",
+    "doctorIndex": 262,
+    "patientIndex": 4,
+    "treatmentIndex": 1,
+    "startDateTime": "2024-03-01T11:30:00.000Z",
+    "endDateTime": "2024-03-01T12:00:00.000Z",
+    "status": "cancelled",
+    "reason": "Ecocardiograma"
+  },
+  {
+    "id": "7f21a687-a159-498a-9",
+    "doctorIndex": 122,
+    "patientIndex": 98,
+    "treatmentIndex": 1,
+    "startDateTime": "2025-03-26T13:30:00.000Z",
+    "endDateTime": "2025-03-26T14:30:00.000Z",
+    "status": "no_show",
+    "reason": "Epilepsia"
+  },
+  {
+    "id": "6a235a01-ae05-45ae-b",
+    "doctorIndex": 298,
+    "patientIndex": 13,
+    "treatmentIndex": 0,
+    "startDateTime": "2024-07-11T16:00:00.000Z",
+    "endDateTime": "2024-07-11T16:30:00.000Z",
+    "status": "scheduled",
+    "reason": "Acné"
+  },
+  {
+    "id": "4423ee94-4925-41ad-9",
+    "doctorIndex": 230,
+    "patientIndex": 22,
+    "treatmentIndex": 2,
+    "startDateTime": "2025-12-22T13:00:00.000Z",
+    "endDateTime": "2025-12-22T13:30:00.000Z",
+    "status": "cancelled",
+    "reason": "Ansiedad"
+  },
+  {
+    "id": "0a775cdb-5625-4794-8",
+    "doctorIndex": 68,
+    "patientIndex": 51,
+    "treatmentIndex": 1,
+    "startDateTime": "2024-10-18T11:00:00.000Z",
+    "endDateTime": "2024-10-18T11:45:00.000Z",
+    "status": "completed",
+    "reason": "Colonoscopia"
+  },
+  {
+    "id": "12cad6cd-3db9-454c-9",
+    "doctorIndex": 347,
+    "patientIndex": 53,
+    "treatmentIndex": 1,
+    "startDateTime": "2024-03-14T13:00:00.000Z",
+    "endDateTime": "2024-03-14T13:45:00.000Z",
+    "status": "no_show",
+    "reason": "Control prenatal"
+  },
+  {
+    "id": "1932415e-22c9-45b6-a",
+    "doctorIndex": 185,
+    "patientIndex": 87,
+    "treatmentIndex": 1,
+    "startDateTime": "2024-05-18T11:30:00.000Z",
+    "endDateTime": "2024-05-18T12:15:00.000Z",
+    "status": "cancelled",
+    "reason": "Vacunación infantil"
+  },
+  {
+    "id": "63154d09-a815-4c3b-9",
+    "doctorIndex": 186,
+    "patientIndex": 78,
+    "treatmentIndex": 2,
+    "startDateTime": "2025-12-26T16:00:00.000Z",
+    "endDateTime": "2025-12-26T16:30:00.000Z",
+    "status": "cancelled",
+    "reason": "Consulta pediátrica"
+  },
+  {
+    "id": "933a96e6-b038-4e5e-9",
+    "doctorIndex": 152,
+    "patientIndex": 55,
+    "treatmentIndex": 1,
+    "startDateTime": "2024-08-26T13:30:00.000Z",
+    "endDateTime": "2024-08-26T14:00:00.000Z",
+    "status": "completed",
+    "reason": "Control de peso"
+  },
+  {
+    "id": "95093cf2-fa27-4c97-8",
+    "doctorIndex": 155,
+    "patientIndex": 86,
+    "treatmentIndex": 2,
+    "startDateTime": "2024-04-10T15:00:00.000Z",
+    "endDateTime": "2024-04-10T15:45:00.000Z",
+    "status": "no_show",
+    "reason": "Diabetes"
+  },
+  {
+    "id": "ef55a005-2a3b-41ec-9",
+    "doctorIndex": 359,
+    "patientIndex": 30,
+    "treatmentIndex": 2,
+    "startDateTime": "2024-08-08T17:30:00.000Z",
+    "endDateTime": "2024-08-08T18:00:00.000Z",
+    "status": "no_show",
+    "reason": "Parkinson"
+  },
+  {
+    "id": "cd681ca4-34fd-41ea-8",
+    "doctorIndex": 338,
+    "patientIndex": 41,
+    "treatmentIndex": 3,
+    "startDateTime": "2024-08-24T12:00:00.000Z",
+    "endDateTime": "2024-08-24T13:00:00.000Z",
+    "status": "cancelled",
+    "reason": "Planificación familiar"
+  },
+  {
+    "id": "90b2f06f-d967-47ea-8",
+    "doctorIndex": 6,
+    "patientIndex": 10,
+    "treatmentIndex": 0,
+    "startDateTime": "2024-04-01T14:30:00.000Z",
+    "endDateTime": "2024-04-01T15:15:00.000Z",
+    "status": "scheduled",
+    "reason": "Electrocardiograma"
+  },
+  {
+    "id": "06c23e69-64c0-4eb0-a",
+    "doctorIndex": 108,
+    "patientIndex": 54,
+    "treatmentIndex": 3,
+    "startDateTime": "2025-12-22T12:00:00.000Z",
+    "endDateTime": "2025-12-22T13:00:00.000Z",
+    "status": "cancelled",
+    "reason": "Esclerosis múltiple"
+  },
+  {
+    "id": "eadf0d59-1585-472b-b",
+    "doctorIndex": 275,
+    "patientIndex": 9,
+    "treatmentIndex": 1,
+    "startDateTime": "2024-03-04T10:00:00.000Z",
+    "endDateTime": "2024-03-04T11:00:00.000Z",
+    "status": "cancelled",
+    "reason": "Ecocardiograma"
+  },
+  {
+    "id": "8cdfab04-ebd6-4de8-b",
+    "doctorIndex": 351,
+    "patientIndex": 27,
+    "treatmentIndex": 2,
+    "startDateTime": "2024-09-09T15:00:00.000Z",
+    "endDateTime": "2024-09-09T15:30:00.000Z",
+    "status": "cancelled",
+    "reason": "Ecografía obstétrica"
+  },
+  {
+    "id": "5b292a1a-0abd-4df5-9",
+    "doctorIndex": 199,
+    "patientIndex": 49,
+    "treatmentIndex": 0,
+    "startDateTime": "2025-09-12T13:00:00.000Z",
+    "endDateTime": "2025-09-12T14:00:00.000Z",
+    "status": "completed",
+    "reason": "Control de crecimiento"
+  },
+  {
+    "id": "c1986657-af19-439b-8",
+    "doctorIndex": 226,
+    "patientIndex": 57,
+    "treatmentIndex": 2,
+    "startDateTime": "2025-07-10T16:30:00.000Z",
+    "endDateTime": "2025-07-10T17:00:00.000Z",
+    "status": "scheduled",
+    "reason": "Ansiedad"
+  },
+  {
+    "id": "6ff3ab93-99fd-42e3-8",
+    "doctorIndex": 364,
+    "patientIndex": 39,
+    "treatmentIndex": 2,
+    "startDateTime": "2024-08-02T10:00:00.000Z",
+    "endDateTime": "2024-08-02T11:00:00.000Z",
+    "status": "no_show",
+    "reason": "Parkinson"
+  },
+  {
+    "id": "7740c148-ea53-48b9-9",
+    "doctorIndex": 366,
+    "patientIndex": 49,
+    "treatmentIndex": 2,
+    "startDateTime": "2025-09-02T13:30:00.000Z",
+    "endDateTime": "2025-09-02T14:15:00.000Z",
+    "status": "no_show",
+    "reason": "Parkinson"
+  },
+  {
+    "id": "949dd5db-7de2-4982-9",
+    "doctorIndex": 174,
+    "patientIndex": 53,
+    "treatmentIndex": 3,
+    "startDateTime": "2024-05-16T13:00:00.000Z",
+    "endDateTime": "2024-05-16T13:45:00.000Z",
+    "status": "no_show",
+    "reason": "Lentes de contacto"
+  },
+  {
+    "id": "6f13c759-ef11-41f3-b",
+    "doctorIndex": 9,
+    "patientIndex": 2,
+    "treatmentIndex": 0,
+    "startDateTime": "2024-05-15T10:00:00.000Z",
+    "endDateTime": "2024-05-15T10:45:00.000Z",
+    "status": "scheduled",
+    "reason": "Electrocardiograma"
+  },
+  {
+    "id": "e3042ee7-26b8-4514-9",
+    "doctorIndex": 371,
+    "patientIndex": 91,
+    "treatmentIndex": 1,
+    "startDateTime": "2024-01-06T10:30:00.000Z",
+    "endDateTime": "2024-01-06T11:30:00.000Z",
+    "status": "scheduled",
+    "reason": "Epilepsia"
+  },
+  {
+    "id": "a4a987e2-a17a-4949-9",
+    "doctorIndex": 27,
+    "patientIndex": 80,
+    "treatmentIndex": 1,
+    "startDateTime": "2024-05-10T13:30:00.000Z",
+    "endDateTime": "2024-05-10T14:30:00.000Z",
+    "status": "no_show",
+    "reason": "Dermatitis"
+  },
+  {
+    "id": "dfae4ba8-a5c6-4e39-9",
+    "doctorIndex": 370,
+    "patientIndex": 93,
+    "treatmentIndex": 3,
+    "startDateTime": "2024-08-19T10:30:00.000Z",
+    "endDateTime": "2024-08-19T11:00:00.000Z",
+    "status": "completed",
+    "reason": "Esclerosis múltiple"
+  },
+  {
+    "id": "c391e9a1-fbec-45d2-8",
+    "doctorIndex": 267,
+    "patientIndex": 67,
+    "treatmentIndex": 1,
+    "startDateTime": "2025-08-01T18:30:00.000Z",
+    "endDateTime": "2025-08-01T19:00:00.000Z",
+    "status": "no_show",
+    "reason": "Ecocardiograma"
+  },
+  {
+    "id": "b1a20624-02b5-4bc5-9",
+    "doctorIndex": 286,
+    "patientIndex": 23,
+    "treatmentIndex": 1,
+    "startDateTime": "2024-05-09T12:30:00.000Z",
+    "endDateTime": "2024-05-09T13:30:00.000Z",
+    "status": "no_show",
+    "reason": "Dermatitis"
+  },
+  {
+    "id": "802a95f7-713a-4abc-9",
+    "doctorIndex": 358,
+    "patientIndex": 61,
+    "treatmentIndex": 2,
+    "startDateTime": "2024-09-19T10:00:00.000Z",
+    "endDateTime": "2024-09-19T10:30:00.000Z",
+    "status": "completed",
+    "reason": "Ecografía obstétrica"
+  },
+  {
+    "id": "aa7cb557-511e-42ab-a",
+    "doctorIndex": 237,
+    "patientIndex": 12,
+    "treatmentIndex": 0,
+    "startDateTime": "2024-09-14T13:30:00.000Z",
+    "endDateTime": "2024-09-14T14:15:00.000Z",
+    "status": "completed",
+    "reason": "Terapia individual"
+  },
+  {
+    "id": "d3f61b33-7d8a-43d7-a",
+    "doctorIndex": 85,
+    "patientIndex": 89,
+    "treatmentIndex": 0,
+    "startDateTime": "2025-03-27T09:30:00.000Z",
+    "endDateTime": "2025-03-27T10:30:00.000Z",
+    "status": "no_show",
+    "reason": "Papanicolaou"
+  },
+  {
+    "id": "ab050212-9fa9-4ab7-8",
+    "doctorIndex": 170,
+    "patientIndex": 87,
+    "treatmentIndex": 0,
+    "startDateTime": "2025-09-25T18:30:00.000Z",
+    "endDateTime": "2025-09-25T19:30:00.000Z",
+    "status": "no_show",
+    "reason": "Examen de vista"
+  },
+  {
+    "id": "f3799736-eb78-48c2-8",
+    "doctorIndex": 328,
+    "patientIndex": 30,
+    "treatmentIndex": 0,
+    "startDateTime": "2025-04-01T09:30:00.000Z",
+    "endDateTime": "2025-04-01T10:15:00.000Z",
+    "status": "cancelled",
+    "reason": "Endoscopia"
+  },
+  {
+    "id": "e0084d47-a970-4669-a",
+    "doctorIndex": 352,
+    "patientIndex": 7,
+    "treatmentIndex": 3,
+    "startDateTime": "2024-12-20T14:00:00.000Z",
+    "endDateTime": "2024-12-20T15:00:00.000Z",
+    "status": "completed",
+    "reason": "Planificación familiar"
+  },
+  {
+    "id": "ef5ca300-3c5b-4e24-a",
+    "doctorIndex": 229,
+    "patientIndex": 90,
+    "treatmentIndex": 0,
+    "startDateTime": "2024-07-02T14:00:00.000Z",
+    "endDateTime": "2024-07-02T14:30:00.000Z",
+    "status": "no_show",
+    "reason": "Terapia individual"
+  },
+  {
+    "id": "e636cd51-19cf-4f9b-a",
+    "doctorIndex": 85,
+    "patientIndex": 74,
+    "treatmentIndex": 1,
+    "startDateTime": "2025-07-19T09:30:00.000Z",
+    "endDateTime": "2025-07-19T10:30:00.000Z",
+    "status": "completed",
+    "reason": "Control prenatal"
+  },
+  {
+    "id": "fa1fd114-3ffb-4fcc-a",
+    "doctorIndex": 275,
+    "patientIndex": 83,
+    "treatmentIndex": 2,
+    "startDateTime": "2025-12-15T11:00:00.000Z",
+    "endDateTime": "2025-12-15T12:00:00.000Z",
+    "status": "no_show",
+    "reason": "Holter"
+  },
+  {
+    "id": "d3247c20-1e2e-4f65-a",
+    "doctorIndex": 305,
+    "patientIndex": 65,
+    "treatmentIndex": 1,
+    "startDateTime": "2024-04-03T16:30:00.000Z",
+    "endDateTime": "2024-04-03T17:00:00.000Z",
+    "status": "cancelled",
+    "reason": "Dermatitis"
+  },
+  {
+    "id": "80e91b17-2d2b-4462-8",
+    "doctorIndex": 87,
+    "patientIndex": 60,
+    "treatmentIndex": 0,
+    "startDateTime": "2024-08-20T11:30:00.000Z",
+    "endDateTime": "2024-08-20T12:15:00.000Z",
+    "status": "no_show",
+    "reason": "Papanicolaou"
+  },
+  {
+    "id": "0b96b3e0-185e-459f-8",
+    "doctorIndex": 145,
+    "patientIndex": 82,
+    "treatmentIndex": 1,
+    "startDateTime": "2024-07-25T12:00:00.000Z",
+    "endDateTime": "2024-07-25T13:00:00.000Z",
+    "status": "cancelled",
+    "reason": "Control de peso"
+  },
+  {
+    "id": "28135c85-0b39-4119-9",
+    "doctorIndex": 286,
+    "patientIndex": 63,
+    "treatmentIndex": 1,
+    "startDateTime": "2025-03-20T10:30:00.000Z",
+    "endDateTime": "2025-03-20T11:30:00.000Z",
+    "status": "no_show",
+    "reason": "Dermatitis"
+  },
+  {
+    "id": "650b975d-aecf-4209-a",
+    "doctorIndex": 219,
+    "patientIndex": 54,
+    "treatmentIndex": 0,
+    "startDateTime": "2024-04-02T13:30:00.000Z",
+    "endDateTime": "2024-04-02T14:00:00.000Z",
+    "status": "completed",
+    "reason": "Terapia individual"
+  },
+  {
+    "id": "94c00c9e-0841-4d7c-a",
+    "doctorIndex": 153,
+    "patientIndex": 74,
+    "treatmentIndex": 0,
+    "startDateTime": "2024-11-06T16:00:00.000Z",
+    "endDateTime": "2024-11-06T17:00:00.000Z",
+    "status": "no_show",
+    "reason": "Plan nutricional"
+  },
+  {
+    "id": "bbe9e1a7-b447-4bd1-b",
+    "doctorIndex": 263,
+    "patientIndex": 8,
+    "treatmentIndex": 2,
+    "startDateTime": "2025-04-07T12:30:00.000Z",
+    "endDateTime": "2025-04-07T13:15:00.000Z",
+    "status": "cancelled",
+    "reason": "Holter"
+  },
+  {
+    "id": "47d4374c-430c-4891-b",
+    "doctorIndex": 358,
+    "patientIndex": 43,
+    "treatmentIndex": 2,
+    "startDateTime": "2024-02-01T11:30:00.000Z",
+    "endDateTime": "2024-02-01T12:00:00.000Z",
+    "status": "scheduled",
+    "reason": "Ecografía obstétrica"
+  },
+  {
+    "id": "c3e73a65-c4b4-472d-a",
+    "doctorIndex": 166,
+    "patientIndex": 73,
+    "treatmentIndex": 0,
+    "startDateTime": "2024-02-23T13:30:00.000Z",
+    "endDateTime": "2024-02-23T14:00:00.000Z",
+    "status": "scheduled",
+    "reason": "Examen de vista"
+  },
+  {
+    "id": "ee745bbc-de94-4267-b",
+    "doctorIndex": 188,
+    "patientIndex": 47,
+    "treatmentIndex": 0,
+    "startDateTime": "2025-10-08T14:00:00.000Z",
+    "endDateTime": "2025-10-08T14:45:00.000Z",
+    "status": "completed",
+    "reason": "Control de crecimiento"
+  },
+  {
+    "id": "75418d06-915d-46ed-a",
+    "doctorIndex": 200,
+    "patientIndex": 43,
+    "treatmentIndex": 1,
+    "startDateTime": "2025-06-28T10:00:00.000Z",
+    "endDateTime": "2025-06-28T10:45:00.000Z",
+    "status": "scheduled",
+    "reason": "Vacunación infantil"
+  },
+  {
+    "id": "0016fd1d-1873-41d3-b",
+    "doctorIndex": 62,
+    "patientIndex": 15,
+    "treatmentIndex": 1,
+    "startDateTime": "2025-12-09T13:30:00.000Z",
+    "endDateTime": "2025-12-09T14:00:00.000Z",
+    "status": "scheduled",
+    "reason": "Colonoscopia"
+  },
+  {
+    "id": "57239717-2b44-4d0b-8",
+    "doctorIndex": 205,
+    "patientIndex": 30,
+    "treatmentIndex": 2,
+    "startDateTime": "2024-02-16T13:00:00.000Z",
+    "endDateTime": "2024-02-16T13:45:00.000Z",
+    "status": "no_show",
+    "reason": "Consulta pediátrica"
+  },
+  {
+    "id": "4146aa2b-be95-4c4d-a",
+    "doctorIndex": 38,
+    "patientIndex": 18,
+    "treatmentIndex": 2,
+    "startDateTime": "2024-03-22T11:00:00.000Z",
+    "endDateTime": "2024-03-22T12:00:00.000Z",
+    "status": "cancelled",
+    "reason": "Psoriasis"
+  },
+  {
+    "id": "d6a2265e-cbc9-481a-a",
+    "doctorIndex": 2,
+    "patientIndex": 84,
+    "treatmentIndex": 2,
+    "startDateTime": "2024-08-16T16:00:00.000Z",
+    "endDateTime": "2024-08-16T17:00:00.000Z",
+    "status": "completed",
+    "reason": "Holter"
+  },
+  {
+    "id": "702c022d-0998-44e9-a",
+    "doctorIndex": 166,
+    "patientIndex": 15,
+    "treatmentIndex": 2,
+    "startDateTime": "2024-10-09T14:00:00.000Z",
+    "endDateTime": "2024-10-09T14:30:00.000Z",
+    "status": "completed",
+    "reason": "Glaucoma"
+  },
+  {
+    "id": "3945fc65-bd59-4f44-9",
+    "doctorIndex": 308,
+    "patientIndex": 57,
+    "treatmentIndex": 3,
+    "startDateTime": "2025-07-01T16:00:00.000Z",
+    "endDateTime": "2025-07-01T16:45:00.000Z",
+    "status": "scheduled",
+    "reason": "Revisión de lunares"
+  },
+  {
+    "id": "205c2f48-d55f-4faf-8",
+    "doctorIndex": 235,
+    "patientIndex": 43,
+    "treatmentIndex": 1,
+    "startDateTime": "2024-05-03T16:00:00.000Z",
+    "endDateTime": "2024-05-03T16:45:00.000Z",
+    "status": "no_show",
+    "reason": "Terapia de pareja"
+  },
+  {
+    "id": "9effd23c-f7c4-4c4d-a",
+    "doctorIndex": 45,
+    "patientIndex": 21,
+    "treatmentIndex": 1,
+    "startDateTime": "2025-03-24T11:30:00.000Z",
+    "endDateTime": "2025-03-24T12:00:00.000Z",
+    "status": "no_show",
+    "reason": "Dermatitis"
+  },
+  {
+    "id": "7b612e1f-5315-4070-a",
+    "doctorIndex": 196,
+    "patientIndex": 5,
+    "treatmentIndex": 2,
+    "startDateTime": "2025-01-28T13:30:00.000Z",
+    "endDateTime": "2025-01-28T14:30:00.000Z",
+    "status": "cancelled",
+    "reason": "Consulta pediátrica"
+  },
+  {
+    "id": "b5f5472f-fb63-49eb-8",
+    "doctorIndex": 181,
+    "patientIndex": 9,
+    "treatmentIndex": 3,
+    "startDateTime": "2024-12-10T13:00:00.000Z",
+    "endDateTime": "2024-12-10T13:45:00.000Z",
+    "status": "completed",
+    "reason": "Lentes de contacto"
+  },
+  {
+    "id": "c14db31d-8c15-4880-b",
+    "doctorIndex": 295,
+    "patientIndex": 35,
+    "treatmentIndex": 1,
+    "startDateTime": "2025-11-18T18:30:00.000Z",
+    "endDateTime": "2025-11-18T19:00:00.000Z",
+    "status": "cancelled",
+    "reason": "Dermatitis"
+  },
+  {
+    "id": "cd696228-ed9c-432f-a",
+    "doctorIndex": 128,
+    "patientIndex": 80,
+    "treatmentIndex": 0,
+    "startDateTime": "2025-07-16T10:00:00.000Z",
+    "endDateTime": "2025-07-16T10:30:00.000Z",
+    "status": "no_show",
+    "reason": "Plan nutricional"
+  },
+  {
+    "id": "cf734865-5ea2-4058-b",
+    "doctorIndex": 194,
+    "patientIndex": 65,
+    "treatmentIndex": 2,
+    "startDateTime": "2024-10-28T14:00:00.000Z",
+    "endDateTime": "2024-10-28T15:00:00.000Z",
+    "status": "no_show",
+    "reason": "Consulta pediátrica"
+  },
+  {
+    "id": "2b1e1bd4-379b-49c6-a",
+    "doctorIndex": 369,
+    "patientIndex": 90,
+    "treatmentIndex": 1,
+    "startDateTime": "2025-09-19T15:30:00.000Z",
+    "endDateTime": "2025-09-19T16:15:00.000Z",
+    "status": "no_show",
+    "reason": "Epilepsia"
+  },
+  {
+    "id": "ad779afc-e6be-4524-a",
+    "doctorIndex": 208,
+    "patientIndex": 28,
+    "treatmentIndex": 0,
+    "startDateTime": "2025-03-22T11:00:00.000Z",
+    "endDateTime": "2025-03-22T11:30:00.000Z",
+    "status": "no_show",
+    "reason": "Control de crecimiento"
+  },
+  {
+    "id": "52df661e-dd99-4847-9",
+    "doctorIndex": 2,
+    "patientIndex": 53,
+    "treatmentIndex": 3,
+    "startDateTime": "2024-08-07T09:00:00.000Z",
+    "endDateTime": "2024-08-07T09:30:00.000Z",
+    "status": "no_show",
+    "reason": "Control de hipertensión"
+  },
+  {
+    "id": "b808c661-3edd-4862-b",
+    "doctorIndex": 115,
+    "patientIndex": 84,
+    "treatmentIndex": 1,
+    "startDateTime": "2025-03-11T14:00:00.000Z",
+    "endDateTime": "2025-03-11T15:00:00.000Z",
+    "status": "scheduled",
+    "reason": "Epilepsia"
+  },
+  {
+    "id": "335a8137-4ed3-4a31-b",
+    "doctorIndex": 163,
+    "patientIndex": 32,
+    "treatmentIndex": 0,
+    "startDateTime": "2024-10-10T10:00:00.000Z",
+    "endDateTime": "2024-10-10T11:00:00.000Z",
+    "status": "cancelled",
+    "reason": "Examen de vista"
+  },
+  {
+    "id": "1a4f1e52-86d6-4d9e-9",
+    "doctorIndex": 194,
+    "patientIndex": 0,
+    "treatmentIndex": 0,
+    "startDateTime": "2025-07-21T12:00:00.000Z",
+    "endDateTime": "2025-07-21T13:00:00.000Z",
+    "status": "cancelled",
+    "reason": "Control de crecimiento"
+  },
+  {
+    "id": "5da5c89c-804a-4839-b",
+    "doctorIndex": 118,
+    "patientIndex": 25,
+    "treatmentIndex": 1,
+    "startDateTime": "2024-06-11T14:30:00.000Z",
+    "endDateTime": "2024-06-11T15:30:00.000Z",
+    "status": "scheduled",
+    "reason": "Epilepsia"
+  },
+  {
+    "id": "cd19832f-0c99-4495-9",
+    "doctorIndex": 341,
+    "patientIndex": 79,
+    "treatmentIndex": 1,
+    "startDateTime": "2024-02-16T10:30:00.000Z",
+    "endDateTime": "2024-02-16T11:00:00.000Z",
+    "status": "completed",
+    "reason": "Control prenatal"
+  },
+  {
+    "id": "67ba5e93-e2a3-4f03-b",
+    "doctorIndex": 291,
+    "patientIndex": 20,
+    "treatmentIndex": 3,
+    "startDateTime": "2024-08-01T10:00:00.000Z",
+    "endDateTime": "2024-08-01T11:00:00.000Z",
+    "status": "cancelled",
+    "reason": "Revisión de lunares"
+  },
+  {
+    "id": "ea11629d-f1be-4c23-b",
+    "doctorIndex": 71,
+    "patientIndex": 60,
+    "treatmentIndex": 0,
+    "startDateTime": "2024-04-17T11:00:00.000Z",
+    "endDateTime": "2024-04-17T11:45:00.000Z",
+    "status": "no_show",
+    "reason": "Endoscopia"
+  },
+  {
+    "id": "16ba4a2d-d059-407a-a",
+    "doctorIndex": 60,
+    "patientIndex": 27,
+    "treatmentIndex": 1,
+    "startDateTime": "2025-10-27T12:30:00.000Z",
+    "endDateTime": "2025-10-27T13:15:00.000Z",
+    "status": "cancelled",
+    "reason": "Colonoscopia"
+  },
+  {
+    "id": "7824ed7f-0629-45c9-b",
+    "doctorIndex": 304,
+    "patientIndex": 7,
+    "treatmentIndex": 0,
+    "startDateTime": "2024-09-21T11:00:00.000Z",
+    "endDateTime": "2024-09-21T12:00:00.000Z",
+    "status": "no_show",
+    "reason": "Acné"
+  },
+  {
+    "id": "d6ac84e6-18f5-4763-b",
+    "doctorIndex": 364,
+    "patientIndex": 4,
+    "treatmentIndex": 1,
+    "startDateTime": "2025-02-14T09:30:00.000Z",
+    "endDateTime": "2025-02-14T10:15:00.000Z",
+    "status": "cancelled",
+    "reason": "Epilepsia"
+  },
+  {
+    "id": "f663f42d-a37b-4d7f-9",
+    "doctorIndex": 25,
+    "patientIndex": 0,
+    "treatmentIndex": 2,
+    "startDateTime": "2024-06-03T12:30:00.000Z",
+    "endDateTime": "2024-06-03T13:00:00.000Z",
+    "status": "scheduled",
+    "reason": "Psoriasis"
+  },
+  {
+    "id": "43c15eb1-9892-47fe-9",
+    "doctorIndex": 78,
+    "patientIndex": 38,
+    "treatmentIndex": 0,
+    "startDateTime": "2024-09-26T12:00:00.000Z",
+    "endDateTime": "2024-09-26T12:45:00.000Z",
+    "status": "cancelled",
+    "reason": "Papanicolaou"
+  },
+  {
+    "id": "9c6e155a-026b-41b7-a",
+    "doctorIndex": 358,
+    "patientIndex": 62,
+    "treatmentIndex": 2,
+    "startDateTime": "2024-01-10T12:30:00.000Z",
+    "endDateTime": "2024-01-10T13:00:00.000Z",
+    "status": "no_show",
+    "reason": "Ecografía obstétrica"
+  },
+  {
+    "id": "9a7ad6a4-aa9f-4822-8",
+    "doctorIndex": 30,
+    "patientIndex": 34,
+    "treatmentIndex": 0,
+    "startDateTime": "2025-08-05T17:30:00.000Z",
+    "endDateTime": "2025-08-05T18:15:00.000Z",
+    "status": "no_show",
+    "reason": "Acné"
+  },
+  {
+    "id": "79f045e8-4d71-4759-9",
+    "doctorIndex": 175,
+    "patientIndex": 20,
+    "treatmentIndex": 1,
+    "startDateTime": "2025-07-14T14:00:00.000Z",
+    "endDateTime": "2025-07-14T14:30:00.000Z",
+    "status": "no_show",
+    "reason": "Cirugía de cataratas"
+  },
+  {
+    "id": "b4c23194-7009-48d6-b",
+    "doctorIndex": 344,
+    "patientIndex": 83,
+    "treatmentIndex": 0,
+    "startDateTime": "2025-07-10T09:30:00.000Z",
+    "endDateTime": "2025-07-10T10:30:00.000Z",
+    "status": "no_show",
+    "reason": "Papanicolaou"
+  },
+  {
+    "id": "778fa233-f76e-49b6-9",
+    "doctorIndex": 160,
+    "patientIndex": 22,
+    "treatmentIndex": 1,
+    "startDateTime": "2025-12-03T11:00:00.000Z",
+    "endDateTime": "2025-12-03T11:30:00.000Z",
+    "status": "cancelled",
+    "reason": "Control de peso"
+  },
+  {
+    "id": "37dd2dc1-484d-4fd9-b",
+    "doctorIndex": 127,
+    "patientIndex": 26,
+    "treatmentIndex": 0,
+    "startDateTime": "2025-10-20T13:00:00.000Z",
+    "endDateTime": "2025-10-20T14:00:00.000Z",
+    "status": "cancelled",
+    "reason": "Plan nutricional"
+  },
+  {
+    "id": "677c0779-4634-4f61-8",
+    "doctorIndex": 313,
+    "patientIndex": 69,
+    "treatmentIndex": 0,
+    "startDateTime": "2025-02-24T15:30:00.000Z",
+    "endDateTime": "2025-02-24T16:00:00.000Z",
+    "status": "no_show",
+    "reason": "Endoscopia"
+  },
+  {
+    "id": "d5b36e6d-5f54-41bb-9",
+    "doctorIndex": 205,
+    "patientIndex": 57,
+    "treatmentIndex": 0,
+    "startDateTime": "2025-02-08T16:30:00.000Z",
+    "endDateTime": "2025-02-08T17:15:00.000Z",
+    "status": "scheduled",
+    "reason": "Control de crecimiento"
+  },
+  {
+    "id": "102dcc7f-4b8c-47f2-a",
+    "doctorIndex": 96,
+    "patientIndex": 33,
+    "treatmentIndex": 3,
+    "startDateTime": "2025-04-26T09:00:00.000Z",
+    "endDateTime": "2025-04-26T09:45:00.000Z",
+    "status": "scheduled",
+    "reason": "Esclerosis múltiple"
+  },
+  {
+    "id": "aff30839-8fd6-4c60-b",
+    "doctorIndex": 306,
+    "patientIndex": 20,
+    "treatmentIndex": 2,
+    "startDateTime": "2024-04-22T12:30:00.000Z",
+    "endDateTime": "2024-04-22T13:30:00.000Z",
+    "status": "scheduled",
+    "reason": "Psoriasis"
+  },
+  {
+    "id": "25df36e3-e609-419e-8",
+    "doctorIndex": 294,
+    "patientIndex": 62,
+    "treatmentIndex": 3,
+    "startDateTime": "2024-04-04T12:30:00.000Z",
+    "endDateTime": "2024-04-04T13:00:00.000Z",
+    "status": "no_show",
+    "reason": "Revisión de lunares"
+  },
+  {
+    "id": "c8e60b7c-03a4-4fa3-a",
+    "doctorIndex": 217,
+    "patientIndex": 56,
+    "treatmentIndex": 0,
+    "startDateTime": "2025-10-11T14:30:00.000Z",
+    "endDateTime": "2025-10-11T15:00:00.000Z",
+    "status": "no_show",
+    "reason": "Terapia individual"
+  },
+  {
+    "id": "1e70b139-810f-4291-8",
+    "doctorIndex": 152,
+    "patientIndex": 44,
+    "treatmentIndex": 0,
+    "startDateTime": "2025-10-27T08:30:00.000Z",
+    "endDateTime": "2025-10-27T09:00:00.000Z",
+    "status": "completed",
+    "reason": "Plan nutricional"
+  },
+  {
+    "id": "1ad37287-2320-41bd-b",
+    "doctorIndex": 190,
+    "patientIndex": 20,
+    "treatmentIndex": 0,
+    "startDateTime": "2025-10-07T10:30:00.000Z",
+    "endDateTime": "2025-10-07T11:00:00.000Z",
+    "status": "completed",
+    "reason": "Control de crecimiento"
+  },
+  {
+    "id": "ddec13b9-e07b-40d3-9",
+    "doctorIndex": 309,
+    "patientIndex": 99,
+    "treatmentIndex": 1,
+    "startDateTime": "2024-05-07T11:00:00.000Z",
+    "endDateTime": "2024-05-07T11:30:00.000Z",
+    "status": "completed",
+    "reason": "Dermatitis"
+  }
+]

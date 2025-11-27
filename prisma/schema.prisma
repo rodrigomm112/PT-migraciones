@@ -1,0 +1,124 @@
+// Prisma schema for Doctoralia Migration Pipeline
+// Based on the provided schema.sql
+
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["multiSchema"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+  schemas  = ["clinic", "public"]
+}
+
+/// Appointment status enum
+enum appointment_status {
+  scheduled
+  completed
+  cancelled
+
+  @@schema("clinic")
+}
+
+/// Visit modality enum
+enum visit_modality {
+  in_person
+  online
+
+  @@schema("clinic")
+}
+
+/// Doctors obtained from Doctoralia
+model doctors {
+  id                 BigInt   @id @default(autoincrement())
+  full_name          String
+  specialty          String
+  city               String
+  address            String?
+  phone_country_code String?  @db.VarChar(8)
+  phone_number       String?  @db.VarChar(32)
+  rating             Decimal? @db.Decimal(2, 1)
+  review_count       Int?
+  source_profile_url String
+
+  // Relations
+  treatments          treatments[]
+  doctor_availability doctor_availability[]
+  appointments        appointments[]
+
+  @@schema("clinic")
+}
+
+/// Treatments/services offered by each doctor
+model treatments {
+  id               BigInt   @id @default(autoincrement())
+  doctor_id        BigInt
+  name             String
+  price            Decimal? @db.Decimal(10, 2)
+  currency         String?  @db.Char(3)
+  duration_minutes Int?     @db.SmallInt
+
+  // Relations
+  doctor       doctors        @relation(fields: [doctor_id], references: [id])
+  appointments appointments[]
+
+  // Unique constraint to avoid duplicate treatments per doctor
+  @@unique([doctor_id, name], name: "ux_treatments_doctor_name")
+  @@schema("clinic")
+}
+
+/// Doctor availability obtained from Doctoralia
+/// Each row represents an available time block
+model doctor_availability {
+  id        BigInt         @id @default(autoincrement())
+  doctor_id BigInt
+  start_at  DateTime       @db.Timestamptz()
+  end_at    DateTime       @db.Timestamptz()
+  modality  visit_modality
+
+  // Relations
+  doctor doctors @relation(fields: [doctor_id], references: [id])
+
+  // Indexes
+  @@index([doctor_id], name: "idx_doctor_availability_doctor_id")
+  @@index([start_at], name: "idx_doctor_availability_start_at")
+  @@schema("clinic")
+}
+
+/// Fictitious patients generated for testing
+model patients {
+  id              BigInt  @id @default(autoincrement())
+  full_name       String
+  document_number String? @db.VarChar(32)
+  phone_number    String? @db.VarChar(32)
+  email           String?
+
+  // Relations
+  appointments appointments[]
+
+  @@schema("clinic")
+}
+
+/// Fictitious medical appointments based on real doctor availability
+model appointments {
+  id           BigInt             @id @default(autoincrement())
+  doctor_id    BigInt
+  patient_id   BigInt
+  treatment_id BigInt
+  start_at     DateTime           @db.Timestamptz()
+  end_at       DateTime           @db.Timestamptz()
+  status       appointment_status @default(scheduled)
+
+  // Relations
+  doctor    doctors    @relation(fields: [doctor_id], references: [id])
+  patient   patients   @relation(fields: [patient_id], references: [id])
+  treatment treatments @relation(fields: [treatment_id], references: [id])
+
+  // Indexes
+  @@index([doctor_id], name: "idx_appointments_doctor_id")
+  @@index([patient_id], name: "idx_appointments_patient_id")
+  @@index([treatment_id], name: "idx_appointments_treatment_id")
+  @@index([start_at], name: "idx_appointments_start_at")
+  @@schema("clinic")
+}

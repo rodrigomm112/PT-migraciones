@@ -1,0 +1,63 @@
+{
+  "name": "doctoralia-migration-pipeline",
+  "version": "1.0.0",
+  "description": "Pipeline de migración de datos de Doctoralia a PostgreSQL con scraping avanzado anti-detección",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "migrate": "prisma migrate deploy",
+    "generate": "prisma generate",
+    "start": "npm run generate && npm run migrate && npm run build && node dist/index.js",
+    "start:prod": "npx prisma migrate deploy && node dist/index.js",
+    "start:docker": "node docker/entrypoint.js",
+    "load": "npx prisma generate && npx prisma migrate deploy && npx tsx src/loadData.ts",
+    "load:docker": "npx prisma generate && npx prisma db push --accept-data-loss && node dist/loadData.js",
+    "scrape": "npx tsx src/scriptScraping.ts",
+    "scrape:fast": "DOCTORS_FOR_CALENDAR=0 npx tsx src/scriptScraping.ts",
+    "scrape:full": "DOCTORS_FOR_CALENDAR=100 npx tsx src/scriptScraping.ts",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "format": "prettier --write \"src/**/*.ts\"",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "@prisma/client": "^5.10.2",
+    "axios": "^1.6.7",
+    "cheerio": "^1.0.0-rc.12",
+    "cli-progress": "^3.12.0",
+    "dotenv": "^16.4.5",
+    "puppeteer": "^22.4.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "puppeteer-extra-plugin-adblocker": "^2.13.6",
+    "puppeteer-extra-plugin-anonymize-ua": "^2.4.6",
+    "user-agents": "^1.1.193",
+    "proxy-chain": "^2.4.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/cli-progress": "^3.11.5",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.11.24",
+    "@types/user-agents": "^1.0.4",
+    "@typescript-eslint/eslint-plugin": "^7.1.0",
+    "@typescript-eslint/parser": "^7.1.0",
+    "eslint": "^8.57.0",
+    "eslint-config-prettier": "^9.1.0",
+    "jest": "^29.7.0",
+    "prettier": "^3.2.5",
+    "prisma": "^5.10.2",
+    "ts-jest": "^29.1.2",
+    "tsx": "^4.7.1",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
